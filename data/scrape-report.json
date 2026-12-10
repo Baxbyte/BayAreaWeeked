@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:00:00-08:00",
+  "generatedAt": "2026-12-09T19:14:00-08:00",
   "offline": false,
   "reports": [
     {
@@ -10,7 +10,7 @@
       "raw": 0,
       "kept": 0,
       "warnings": [],
-      "ms": 42,
+      "ms": 46,
       "reason": "TICKETMASTER_API_KEY not set"
     },
     {
@@ -21,7 +21,7 @@
       "raw": 0,
       "kept": 0,
       "warnings": [],
-      "ms": 43,
+      "ms": 45,
       "reason": "SEATGEEK_CLIENT_ID not set"
     },
     {
@@ -29,13 +29,13 @@
       "name": "AllEvents",
       "type": "jsonld",
       "status": "ok",
-      "raw": 1496,
-      "kept": 1323,
+      "raw": 1501,
+      "kept": 1319,
       "warnings": [
         "allevents: HTTP 404 for https://allevents.in/napa/all",
         "allevents: HTTP 404 for https://allevents.in/campbell/all"
       ],
-      "ms": 46747
+      "ms": 45563
     },
     {
       "id": "luma-sf",
@@ -45,7 +45,7 @@
       "raw": 20,
       "kept": 20,
       "warnings": [],
-      "ms": 1114
+      "ms": 908
     },
     {
       "id": "ferry-building",
@@ -55,7 +55,7 @@
       "raw": 6,
       "kept": 0,
       "warnings": [],
-      "ms": 620
+      "ms": 429
     },
     {
       "id": "ucsf",
@@ -65,7 +65,7 @@
       "raw": 9,
       "kept": 9,
       "warnings": [],
-      "ms": 10151
+      "ms": 2077
     },
     {
       "id": "sjsu",
@@ -73,9 +73,9 @@
       "type": "localist",
       "status": "ok",
       "raw": 135,
-      "kept": 135,
+      "kept": 132,
       "warnings": [],
-      "ms": 9623
+      "ms": 4735
     },
     {
       "id": "funcheap",
@@ -83,9 +83,9 @@
       "type": "rss",
       "status": "ok",
       "raw": 10,
-      "kept": 0,
+      "kept": 2,
       "warnings": [],
-      "ms": 800
+      "ms": 308
     },
     {
       "id": "funcheap-days",
@@ -95,7 +95,7 @@
       "raw": 241,
       "kept": 239,
       "warnings": [],
-      "ms": 12614
+      "ms": 16206
     },
     {
       "id": "19hz",
@@ -103,19 +103,19 @@
       "type": "nineteenhz",
       "status": "ok",
       "raw": 185,
-      "kept": 167,
+      "kept": 169,
       "warnings": [],
-      "ms": 848
+      "ms": 826
     },
     {
       "id": "stanford",
       "name": "Stanford Events",
       "type": "localist",
       "status": "ok",
-      "raw": 181,
-      "kept": 180,
+      "raw": 182,
+      "kept": 179,
       "warnings": [],
-      "ms": 14104
+      "ms": 9165
     },
     {
       "id": "roundups",
@@ -125,7 +125,7 @@
       "raw": 0,
       "kept": 0,
       "warnings": [],
-      "ms": 2,
+      "ms": 1,
       "reason": "OPENROUTER_API_KEY not set"
     }
   ]
