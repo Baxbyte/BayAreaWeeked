@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:03:00-08:00",
+  "generatedAt": "2026-12-22T11:25:00-08:00",
   "offline": false,
   "reports": [
     {
@@ -10,7 +10,7 @@
       "raw": 0,
       "kept": 0,
       "warnings": [],
-      "ms": 63,
+      "ms": 78,
       "reason": "TICKETMASTER_API_KEY not set"
     },
     {
@@ -21,7 +21,7 @@
       "raw": 0,
       "kept": 0,
       "warnings": [],
-      "ms": 62,
+      "ms": 77,
       "reason": "SEATGEEK_CLIENT_ID not set"
     },
     {
@@ -29,13 +29,13 @@
       "name": "AllEvents",
       "type": "jsonld",
       "status": "ok",
-      "raw": 1505,
-      "kept": 1233,
+      "raw": 1518,
+      "kept": 1260,
       "warnings": [
         "allevents: HTTP 404 for https://allevents.in/napa/all",
         "allevents: HTTP 404 for https://allevents.in/campbell/all"
       ],
-      "ms": 45682
+      "ms": 46822
     },
     {
       "id": "luma-sf",
@@ -45,7 +45,7 @@
       "raw": 20,
       "kept": 20,
       "warnings": [],
-      "ms": 981
+      "ms": 1191
     },
     {
       "id": "ferry-building",
@@ -55,7 +55,7 @@
       "raw": 20,
       "kept": 2,
       "warnings": [],
-      "ms": 729
+      "ms": 650
     },
     {
       "id": "ucsf",
@@ -65,17 +65,17 @@
       "raw": 1,
       "kept": 1,
       "warnings": [],
-      "ms": 3175
+      "ms": 2172
     },
     {
       "id": "sjsu",
       "name": "San José State Events",
       "type": "localist",
       "status": "ok",
-      "raw": 74,
-      "kept": 72,
+      "raw": 70,
+      "kept": 69,
       "warnings": [],
-      "ms": 1345
+      "ms": 1983
     },
     {
       "id": "funcheap",
@@ -83,17 +83,17 @@
       "type": "rss",
       "status": "ok",
       "raw": 10,
-      "kept": 3,
+      "kept": 0,
       "warnings": [],
-      "ms": 680
+      "ms": 595
     },
     {
       "id": "funcheap-days",
       "name": "SF Funcheap",
       "type": "jsonld",
       "status": "ok",
-      "raw": 187,
-      "kept": 186,
+      "raw": 199,
+      "kept": 198,
       "warnings": [],
       "ms": 12647
     },
@@ -102,20 +102,20 @@
       "name": "19hz",
       "type": "nineteenhz",
       "status": "ok",
-      "raw": 171,
-      "kept": 151,
+      "raw": 169,
+      "kept": 149,
       "warnings": [],
-      "ms": 859
+      "ms": 876
     },
     {
       "id": "stanford",
       "name": "Stanford Events",
       "type": "localist",
       "status": "ok",
-      "raw": 138,
-      "kept": 133,
+      "raw": 140,
+      "kept": 139,
       "warnings": [],
-      "ms": 13223
+      "ms": 9627
     },
     {
       "id": "roundups",
