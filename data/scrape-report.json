@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T11:57:00-08:00",
+  "generatedAt": "2026-12-31T23:40:00-08:00",
   "offline": false,
   "reports": [
     {
@@ -10,7 +10,7 @@
       "raw": 0,
       "kept": 0,
       "warnings": [],
-      "ms": 49,
+      "ms": 47,
       "reason": "TICKETMASTER_API_KEY not set"
     },
     {
@@ -21,7 +21,7 @@
       "raw": 0,
       "kept": 0,
       "warnings": [],
-      "ms": 48,
+      "ms": 46,
       "reason": "SEATGEEK_CLIENT_ID not set"
     },
     {
@@ -29,13 +29,13 @@
       "name": "AllEvents",
       "type": "jsonld",
       "status": "ok",
-      "raw": 1534,
-      "kept": 1318,
+      "raw": 1518,
+      "kept": 1294,
       "warnings": [
         "allevents: HTTP 404 for https://allevents.in/napa/all",
         "allevents: HTTP 404 for https://allevents.in/campbell/all"
       ],
-      "ms": 45744
+      "ms": 45470
     },
     {
       "id": "luma-sf",
@@ -45,7 +45,7 @@
       "raw": 20,
       "kept": 20,
       "warnings": [],
-      "ms": 595
+      "ms": 508
     },
     {
       "id": "ferry-building",
@@ -55,7 +55,7 @@
       "raw": 20,
       "kept": 2,
       "warnings": [],
-      "ms": 340
+      "ms": 453
     },
     {
       "id": "ucsf",
@@ -65,7 +65,7 @@
       "raw": 1,
       "kept": 1,
       "warnings": [],
-      "ms": 2959
+      "ms": 11753
     },
     {
       "id": "sjsu",
@@ -75,7 +75,7 @@
       "raw": 62,
       "kept": 61,
       "warnings": [],
-      "ms": 2273
+      "ms": 4802
     },
     {
       "id": "funcheap",
@@ -83,29 +83,29 @@
       "type": "rss",
       "status": "ok",
       "raw": 10,
-      "kept": 0,
+      "kept": 2,
       "warnings": [],
-      "ms": 792
+      "ms": 363
     },
     {
       "id": "funcheap-days",
       "name": "SF Funcheap",
       "type": "jsonld",
       "status": "ok",
-      "raw": 197,
-      "kept": 196,
+      "raw": 196,
+      "kept": 193,
       "warnings": [],
-      "ms": 21944
+      "ms": 12493
     },
     {
       "id": "19hz",
       "name": "19hz",
       "type": "nineteenhz",
       "status": "ok",
-      "raw": 239,
-      "kept": 200,
+      "raw": 241,
+      "kept": 202,
       "warnings": [],
-      "ms": 597
+      "ms": 891
     },
     {
       "id": "stanford",
@@ -113,9 +113,9 @@
       "type": "localist",
       "status": "ok",
       "raw": 178,
-      "kept": 177,
+      "kept": 176,
       "warnings": [],
-      "ms": 17428
+      "ms": 17347
     },
     {
       "id": "roundups",
