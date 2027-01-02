@@ -1,9 +1,6 @@
 name: Daily scrape, build & deploy
 
 on:
-  schedule:
-    - cron: '17 12 * * *'   # ~5am Pacific: morning refresh
-    - cron: '47 0 * * *'    # ~5pm Pacific: evening refresh (new "tonight" + weekend listings)
   workflow_dispatch:
     inputs:
       force:
